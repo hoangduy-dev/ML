@@ -1,0 +1,8 @@
+code/venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ds_store
+results/
+data/intermediate/
+ML_Predict_liquidity_Risk_VietNam_Bank.zip
